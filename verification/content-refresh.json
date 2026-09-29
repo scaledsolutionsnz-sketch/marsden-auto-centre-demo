@@ -1,0 +1,33 @@
+{
+  "source": "https://www.marsdenautocentre.co.nz/",
+  "checks": [
+    {
+      "page": "panel-beating.html",
+      "sourceParagraphsPresent": 6
+    },
+    {
+      "page": "spray-painting.html",
+      "sourceParagraphsPresent": 5
+    },
+    {
+      "page": "restoration.html",
+      "sourceParagraphsPresent": 9
+    },
+    {
+      "page": "tyres.html",
+      "sourceParagraphsPresent": 10
+    },
+    {
+      "page": "insurance-repairs.html",
+      "sourceParagraphsPresent": 6
+    }
+  ],
+  "localLinks": "pass",
+  "browser": {
+    "homepage": "pass",
+    "mobileWidth": 375,
+    "horizontalOverflow": false,
+    "mobileMenu": "pass",
+    "pageErrors": []
+  }
+}
